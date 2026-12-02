@@ -33,7 +33,7 @@ merged = merge_cluster(records, result.clusters[0])
 - **Limits**: Blocks exceeding `max_block_size` and datasets exceeding `max_records` raise `DedupeError`.
 - **Options**: Rules support `exact`, `jaro_winkler`, `levenshtein`, or `numeric` methods with `none`, `casefold`, `alnum`, or `digits` normalizers.
 
-## Why not <best-known alternative>?
+## Why not an existing alternative?
 
 Unlike frameworks such as dedupe.io or recordlinkage, this library requires no training data, has no dependency on pandas, and provides deterministic, explainable per-field similarity scores.
 
